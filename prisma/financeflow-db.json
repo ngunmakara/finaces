@@ -1,0 +1,359 @@
+{
+  "users": [
+    {
+      "id": "usr_ce0hpcnomwrxik2i",
+      "email": "demo@financeflow.com",
+      "name": "Alex Rivers",
+      "passwordHash": "$2a$10$b8271.0IDbgjRwMTAx8XqOa8Qwps1XrPCBRmK59wxKQl3M3BaFRJi",
+      "currency": "USD",
+      "createdAt": "2026-11-22T14:25:24.760Z",
+      "updatedAt": "2026-11-22T14:25:24.760Z"
+    },
+    {
+      "id": "usr_ttmm38e0mwryav4n",
+      "email": "ngunmakara009@gmail.com",
+      "name": "Ngun Makara",
+      "passwordHash": "$2a$10$Ue2Mb0Q/0lCYaPEPUli5n.iGvIlir.ye33LUsN93jAjFY6B.rFoKC",
+      "currency": "USD",
+      "createdAt": "2026-11-22T14:47:25.463Z",
+      "updatedAt": "2026-11-26T03:29:59.072Z"
+    }
+  ],
+  "transactions": [
+    {
+      "id": "tx_ywyp288cmwrxik2i",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "INCOME",
+      "amount": 6250,
+      "category": "Primary Salary",
+      "description": "Acme Corp Monthly Base Salary",
+      "date": "2026-11-01T05:00:00.000Z",
+      "notes": "Direct deposit net payment",
+      "createdAt": "2026-11-01T05:00:00.000Z",
+      "updatedAt": "2026-11-01T05:00:00.000Z"
+    },
+    {
+      "id": "tx_ttvl0a5bmwrxik2j",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "INCOME",
+      "amount": 1400,
+      "category": "Freelance / Client Work",
+      "description": "UI/UX Redesign for FinTech App",
+      "date": "2026-11-10T05:00:00.000Z",
+      "notes": "Milestone 1 delivered",
+      "createdAt": "2026-11-10T05:00:00.000Z",
+      "updatedAt": "2026-11-10T05:00:00.000Z"
+    },
+    {
+      "id": "tx_q1suq782mwrxik2j",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "EXPENSE",
+      "amount": 1850,
+      "category": "Housing & Rent",
+      "description": "Monthly Luxury Apartment Rent",
+      "date": "2026-11-02T05:00:00.000Z",
+      "notes": null,
+      "createdAt": "2026-11-02T05:00:00.000Z",
+      "updatedAt": "2026-11-02T05:00:00.000Z"
+    },
+    {
+      "id": "tx_edzi5wpkmwrxik2k",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "EXPENSE",
+      "amount": 145.2,
+      "category": "Food & Groceries",
+      "description": "Weekly Groceries - Whole Foods",
+      "date": "2026-11-03T05:00:00.000Z",
+      "notes": null,
+      "createdAt": "2026-11-03T05:00:00.000Z",
+      "updatedAt": "2026-11-03T05:00:00.000Z"
+    },
+    {
+      "id": "tx_qyr99bf9mwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "EXPENSE",
+      "amount": 42.5,
+      "category": "Dining Out",
+      "description": "Dinner & Cocktails with team",
+      "date": "2026-11-05T05:00:00.000Z",
+      "notes": null,
+      "createdAt": "2026-11-05T05:00:00.000Z",
+      "updatedAt": "2026-11-05T05:00:00.000Z"
+    },
+    {
+      "id": "tx_8efkg88cmwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "EXPENSE",
+      "amount": 85,
+      "category": "Transportation",
+      "description": "Metro card & Uber rides",
+      "date": "2026-11-06T05:00:00.000Z",
+      "notes": null,
+      "createdAt": "2026-11-06T05:00:00.000Z",
+      "updatedAt": "2026-11-06T05:00:00.000Z"
+    },
+    {
+      "id": "tx_k8p2kclkmwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "EXPENSE",
+      "amount": 120,
+      "category": "Utilities & Bills",
+      "description": "Gigabit Fiber Internet & Power",
+      "date": "2026-11-08T05:00:00.000Z",
+      "notes": null,
+      "createdAt": "2026-11-08T05:00:00.000Z",
+      "updatedAt": "2026-11-08T05:00:00.000Z"
+    },
+    {
+      "id": "tx_lh9kqn13mwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "EXPENSE",
+      "amount": 89.99,
+      "category": "Health & Fitness",
+      "description": "Equinox Gym Monthly Pass",
+      "date": "2026-11-09T05:00:00.000Z",
+      "notes": null,
+      "createdAt": "2026-11-09T05:00:00.000Z",
+      "updatedAt": "2026-11-09T05:00:00.000Z"
+    },
+    {
+      "id": "tx_bujkxz4wmwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "EXPENSE",
+      "amount": 210.45,
+      "category": "Food & Groceries",
+      "description": "Costco Bulk Pantry Restock",
+      "date": "2026-11-12T05:00:00.000Z",
+      "notes": null,
+      "createdAt": "2026-11-12T05:00:00.000Z",
+      "updatedAt": "2026-11-12T05:00:00.000Z"
+    },
+    {
+      "id": "tx_pu2zmi4ymwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "EXPENSE",
+      "amount": 65,
+      "category": "Entertainment",
+      "description": "Concert tickets & Spotify sub",
+      "date": "2026-11-14T05:00:00.000Z",
+      "notes": null,
+      "createdAt": "2026-11-14T05:00:00.000Z",
+      "updatedAt": "2026-11-14T05:00:00.000Z"
+    },
+    {
+      "id": "tx_0ej8f5p8mwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "EXPENSE",
+      "amount": 199,
+      "category": "Shopping & Personal",
+      "description": "Ergonomic Desk Accessories",
+      "date": "2026-11-16T05:00:00.000Z",
+      "notes": null,
+      "createdAt": "2026-11-16T05:00:00.000Z",
+      "updatedAt": "2026-11-16T05:00:00.000Z"
+    },
+    {
+      "id": "tx_zct6d3z5mwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "INCOME",
+      "amount": 320,
+      "category": "Investments & Dividends",
+      "description": "Vanguard Total Index Dividend",
+      "date": "2026-11-18T05:00:00.000Z",
+      "notes": null,
+      "createdAt": "2026-11-18T05:00:00.000Z",
+      "updatedAt": "2026-11-18T05:00:00.000Z"
+    },
+    {
+      "id": "tx_hoogk0g9mwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "INCOME",
+      "amount": 6250,
+      "category": "Primary Salary",
+      "description": "Acme Corp Monthly Base Salary",
+      "date": "2026-10-01T05:00:00.000Z",
+      "notes": null,
+      "createdAt": "2026-10-01T05:00:00.000Z",
+      "updatedAt": "2026-10-01T05:00:00.000Z"
+    },
+    {
+      "id": "tx_gf43fqkcmwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "INCOME",
+      "amount": 2200,
+      "category": "Freelance / Client Work",
+      "description": "Mobile Design Sprint Milestone 2",
+      "date": "2026-10-15T05:00:00.000Z",
+      "notes": null,
+      "createdAt": "2026-10-15T05:00:00.000Z",
+      "updatedAt": "2026-10-15T05:00:00.000Z"
+    },
+    {
+      "id": "tx_rnnlqlj7mwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "EXPENSE",
+      "amount": 1850,
+      "category": "Housing & Rent",
+      "description": "Monthly Luxury Apartment Rent",
+      "date": "2026-10-02T05:00:00.000Z",
+      "notes": null,
+      "createdAt": "2026-10-02T05:00:00.000Z",
+      "updatedAt": "2026-10-02T05:00:00.000Z"
+    },
+    {
+      "id": "tx_q3lin77gmwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "EXPENSE",
+      "amount": 380,
+      "category": "Food & Groceries",
+      "description": "Supermarket & Artisan Market",
+      "date": "2026-10-07T05:00:00.000Z",
+      "notes": null,
+      "createdAt": "2026-10-07T05:00:00.000Z",
+      "updatedAt": "2026-10-07T05:00:00.000Z"
+    },
+    {
+      "id": "tx_fobj3i37mwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "EXPENSE",
+      "amount": 160,
+      "category": "Dining Out",
+      "description": "Weekend Celebratory Dinner",
+      "date": "2026-10-14T05:00:00.000Z",
+      "notes": null,
+      "createdAt": "2026-10-14T05:00:00.000Z",
+      "updatedAt": "2026-10-14T05:00:00.000Z"
+    },
+    {
+      "id": "tx_miy72xeqmwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "EXPENSE",
+      "amount": 135,
+      "category": "Utilities & Bills",
+      "description": "Electric, Water & Heating",
+      "date": "2026-10-19T05:00:00.000Z",
+      "notes": null,
+      "createdAt": "2026-10-19T05:00:00.000Z",
+      "updatedAt": "2026-10-19T05:00:00.000Z"
+    },
+    {
+      "id": "tx_29pr0q2fmwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "INCOME",
+      "amount": 6250,
+      "category": "Primary Salary",
+      "description": "Acme Corp Monthly Base Salary",
+      "date": "2026-09-01T05:00:00.000Z",
+      "notes": null,
+      "createdAt": "2026-09-01T05:00:00.000Z",
+      "updatedAt": "2026-09-01T05:00:00.000Z"
+    },
+    {
+      "id": "tx_nv2xkao7mwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "EXPENSE",
+      "amount": 1850,
+      "category": "Housing & Rent",
+      "description": "Monthly Luxury Apartment Rent",
+      "date": "2026-09-02T05:00:00.000Z",
+      "notes": null,
+      "createdAt": "2026-09-02T05:00:00.000Z",
+      "updatedAt": "2026-09-02T05:00:00.000Z"
+    },
+    {
+      "id": "tx_97hoy0oqmwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "type": "EXPENSE",
+      "amount": 420,
+      "category": "Food & Groceries",
+      "description": "Monthly Grocery Shopping",
+      "date": "2026-09-10T05:00:00.000Z",
+      "notes": null,
+      "createdAt": "2026-09-10T05:00:00.000Z",
+      "updatedAt": "2026-09-10T05:00:00.000Z"
+    }
+  ],
+  "budgets": [
+    {
+      "id": "bdg_3ji25toamwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "category": "Housing & Rent",
+      "amount": 1900,
+      "month": "2026-11",
+      "createdAt": "2026-11-22T14:25:24.760Z",
+      "updatedAt": "2026-11-22T14:25:24.760Z"
+    },
+    {
+      "id": "bdg_6jisrfxwmwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "category": "Food & Groceries",
+      "amount": 550,
+      "month": "2026-11",
+      "createdAt": "2026-11-22T14:25:24.760Z",
+      "updatedAt": "2026-11-22T14:25:24.760Z"
+    },
+    {
+      "id": "bdg_r26bknilmwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "category": "Dining Out",
+      "amount": 250,
+      "month": "2026-11",
+      "createdAt": "2026-11-22T14:25:24.760Z",
+      "updatedAt": "2026-11-22T14:25:24.760Z"
+    },
+    {
+      "id": "bdg_z1rrdvd7mwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "category": "Transportation",
+      "amount": 150,
+      "month": "2026-11",
+      "createdAt": "2026-11-22T14:25:24.760Z",
+      "updatedAt": "2026-11-22T14:25:24.760Z"
+    },
+    {
+      "id": "bdg_5f36shn7mwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "category": "Utilities & Bills",
+      "amount": 200,
+      "month": "2026-11",
+      "createdAt": "2026-11-22T14:25:24.760Z",
+      "updatedAt": "2026-11-22T14:25:24.760Z"
+    },
+    {
+      "id": "bdg_b1c6iizvmwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "category": "Entertainment",
+      "amount": 150,
+      "month": "2026-11",
+      "createdAt": "2026-11-22T14:25:24.760Z",
+      "updatedAt": "2026-11-22T14:25:24.760Z"
+    },
+    {
+      "id": "bdg_o0utc3p9mwrxik2m",
+      "userId": "usr_ce0hpcnomwrxik2i",
+      "category": "Shopping & Personal",
+      "amount": 300,
+      "month": "2026-11",
+      "createdAt": "2026-11-22T14:25:24.760Z",
+      "updatedAt": "2026-11-22T14:25:24.760Z"
+    },
+    {
+      "id": "bdg_sddgk8fzmwwzpdsu",
+      "userId": "usr_ttmm38e0mwryav4n",
+      "category": "Housing & Rent",
+      "amount": 1111,
+      "month": "2026-11",
+      "createdAt": "2026-11-26T03:25:33.342Z",
+      "updatedAt": "2026-11-26T03:25:33.342Z"
+    },
+    {
+      "id": "bdg_btsdoogqmwx018mh",
+      "userId": "usr_ttmm38e0mwryav4n",
+      "category": "Travel",
+      "amount": 500,
+      "month": "2026-11",
+      "createdAt": "2026-11-26T03:34:46.505Z",
+      "updatedAt": "2026-11-26T03:34:46.505Z"
+    }
+  ]
+}
